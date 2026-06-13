@@ -1,8 +1,4 @@
-"""
-Скрипт обучения моделей.
-Запускать один раз: python train_models.py
-Результат: models.pkl рядом со скриптом.
-"""
+
 
 import pandas as pd
 import numpy as np
